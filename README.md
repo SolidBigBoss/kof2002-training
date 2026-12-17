@@ -1,3 +1,5 @@
+[Português](README.md) · [English](README.en.md) · [Español](README.es.md)
+
 # KOF 2002 Training
 
 Mod Lua para treinar offline no Fightcade FBNeo para Windows. Pressione **Insert** durante a luta, escolha um dos 44 lutadores de P1 e confirme com **Enter**. A luta recomeça no mesmo cenário contra Iori, sem precisar navegar pela seleção original.
