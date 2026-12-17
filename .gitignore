@@ -1,0 +1,9 @@
+/Treino/
+*.zip
+*.fs*
+*.dll
+*.exe
+*.gd
+*.bin
+*.ini
+/Offline/
